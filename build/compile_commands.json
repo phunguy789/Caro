@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/phu/exercise/CS1/Project/TEST/build/_deps/sheenbidi-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DSB_CONFIG_UNITY @CMakeFiles\\SheenBidi.dir\\includes_C.rsp -w -o CMakeFiles\\SheenBidi.dir\\Source\\SheenBidi.c.obj -c D:\\phu\\exercise\\CS1\\Project\\TEST\\build\\_deps\\sheenbidi-src\\Source\\SheenBidi.c",
+  "file": "D:/phu/exercise/CS1/Project/TEST/build/_deps/sheenbidi-src/Source/SheenBidi.c",
+  "output": "_deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.obj"
+}
+]
